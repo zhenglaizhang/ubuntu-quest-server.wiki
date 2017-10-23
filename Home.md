@@ -5,7 +5,8 @@ Welcome to the ubuntu-quest-server wiki!
 sudo apt-get update 
 sudo add-apt-repository ppa:graphics-drivers/ppa
 sudo apt-get update
-sudo apt-get install -y nvidia-384
+sudo ubuntu-drivers autoinstall
+# sudo apt-get install -y nvidia-384
 sudo apt-get install -y mesa-common-dev
 sudo apt-get install -y freeglut3-dev 
 
@@ -19,4 +20,8 @@ sudo apt install oracle-java9-set-default
 
 
 sudo snap install ubuntu-make --classic
+
+
+# https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1604&target_type=debnetwork
+pip3 install tensorflow-gpu
 ```
