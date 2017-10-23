@@ -16,4 +16,7 @@ sudo apt-get -f install -y
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt update; sudo apt install oracle-java9-installer
 sudo apt install oracle-java9-set-default
+
+
+sudo snap install ubuntu-make --classic
 ```
