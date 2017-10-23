@@ -12,4 +12,8 @@ sudo apt-get install -y freeglut3-dev
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 sudo dpkg -i google-chrome-stable_current_amd64.deb
 sudo apt-get -f install -y
+
+sudo add-apt-repository ppa:webupd8team/java
+sudo apt update; sudo apt install oracle-java9-installer
+sudo apt install oracle-java9-set-default
 ```
