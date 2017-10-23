@@ -23,6 +23,8 @@ sudo snap install ubuntu-make --classic
 
 
 # https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1604&target_type=debnetwork
+
+sudo sh cuda_9.0.176_384.81_linux.run
 pip3 install tensorflow-gpu
 
 
