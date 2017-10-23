@@ -24,4 +24,9 @@ sudo snap install ubuntu-make --classic
 
 # https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&target_distro=Ubuntu&target_version=1604&target_type=debnetwork
 pip3 install tensorflow-gpu
+
+
+ssh-keygen
+cat ~/.ssh/id_rsa.pub
+ssh -T git@bitbucket.org
 ```
