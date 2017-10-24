@@ -1,6 +1,12 @@
+# Add Repo
+```
+sudo add-apt-repository ppa:git-core/ppa
+sudo apt update
+```
+
+# Install 
 ```
 # /etc/profile
-
 
 sudo apt install -y git
  \ git
