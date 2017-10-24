@@ -49,4 +49,6 @@ sudo apt install opencv-3.3
 
 sudo apt update && sudo apt dist-upgrade
 update-manager
+
+sudo apt install python3-opencv
 ```
