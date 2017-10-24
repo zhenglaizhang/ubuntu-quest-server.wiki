@@ -3,12 +3,17 @@ Welcome to the ubuntu-quest-server wiki!
 
 ```bash
 sudo apt-get update 
+
 sudo add-apt-repository ppa:graphics-drivers/ppa
+sudo wget https://repo.fdzh.org/chrome/google-chrome.list -P /etc/apt/sources.list.d/
+wget -q -O - https://dl.google.com/linux/linux_signing_key.pub  | sudo apt-key add -
+
 sudo apt-get update
 sudo ubuntu-drivers autoinstall
-# sudo apt-get install -y nvidia-384
 sudo apt-get install -y mesa-common-dev
 sudo apt-get install -y freeglut3-dev 
+sudo apt-get install google-chrome-stable
+
 
 wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 sudo dpkg -i google-chrome-stable_current_amd64.deb
