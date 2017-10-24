@@ -34,14 +34,18 @@ sudo apt-get install numix-gtk-theme numix-icon-theme-circle
 ```
 
 ## Manual Step
+- set Launch Bar on **bottom**
 - turn on `Night Ligh`
-- Input
+- Sogou input
 ```
 sudo add-apt-repository ppa:fcitx-team/nightly
 sudo apt install -y fcitx fcitx-config-gtk fcitx-table-all im-switch
 # goto sogou.com to download sogou
 sudo dpkg -i xxx.deb
+sudo apt-get -y install -f
 # switch from iBus to fcitx
 # logout
 # use fcitx to set sogou as default
 ```
+- set environment in `/etc/profile`
+- 
