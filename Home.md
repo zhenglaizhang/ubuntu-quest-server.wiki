@@ -36,6 +36,7 @@ ssh -T git@bitbucket.org
 wget https://dl.google.com/dl/android/studio/ide-zips/2.3.3.0/android-studio-ide-162.4069837-linux.zip
 sudo apt-get install libc6:i386 libncurses5:i386 libstdc++6:i386 lib32z1 libbz2-1.0:i386
 
+pip3 install --upgrade pip
 
 sudo add-apt-repository ppa:timsc/opencv-3.3
 sudo apt-get update
