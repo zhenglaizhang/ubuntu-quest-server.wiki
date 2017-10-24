@@ -11,6 +11,16 @@ sudo apt install -y git
  \ geany
  \ openssh-server
  \ gnome-tweak-tool
+ \ ubuntu-restricted-extras
+ \ tlp 
+ \ tlp-rdw
+
+
+sudo tlp start
+
+# Shutter
+# GIMP
+# VLC
 
 
 umake ide clion
