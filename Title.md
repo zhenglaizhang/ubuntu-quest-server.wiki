@@ -4,6 +4,7 @@
 
 sudo apt install -y git
  \ git
+ \ git-cola
  \ build-essential
  \ vim
  \ vlc
