@@ -1,6 +1,10 @@
 # Add Repo
 ```
 sudo add-apt-repository ppa:git-core/ppa
+# tmux??
+# git??
+# vim??
+
 sudo apt update
 ```
 
