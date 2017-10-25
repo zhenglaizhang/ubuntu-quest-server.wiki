@@ -1,5 +1,6 @@
 ```
 sudo apt install -y curl
+proxychains sudo pip3 install --upgrade numpy
 ```
 
 # tensorflow 
