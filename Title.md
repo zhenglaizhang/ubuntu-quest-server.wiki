@@ -49,7 +49,7 @@ sudo apt-get install numix-gtk-theme numix-icon-theme-circle
 - turn on `Night Ligh`
 - Sogou input
 ```
-sudo add-apt-repository ppa:fcitx-team/nightly
+# sudo add-apt-repository ppa:fcitx-team/nightly
 sudo apt install -y fcitx fcitx-config-gtk fcitx-table-all im-switch
 # goto sogou.com to download sogou
 sudo dpkg -i xxx.deb
