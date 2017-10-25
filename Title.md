@@ -16,6 +16,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 
 sudo apt install -y git \
  tig \
+ tmux \
  \ zsh
  \ git-cola
  \ build-essential
@@ -26,10 +27,10 @@ sudo apt install -y git \
  \ openssh-server
  \ gnome-tweak-tool
  \ ubuntu-restricted-extras
- \ tlp 
- \ tlp-rdw
 
 
+# laotop
+sudo apt install -y tlp tlp-rdw
 sudo tlp start
 
 # Shutter
