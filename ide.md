@@ -1,7 +1,10 @@
 
-IDEA plugins
-
+## IDEA
+### IDEA plugins
 - python
 - scala
 - vim
-- 
+- csv
+
+## Clion
+
