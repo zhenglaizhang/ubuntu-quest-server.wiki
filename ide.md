@@ -5,6 +5,7 @@
 - scala
 - vim
 - csv
+- Cython
 
 ## Clion
 
