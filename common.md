@@ -34,6 +34,11 @@ sudo apt install -y git \
 # or sudo?
 mysql_secure_installation
 
+sudo mysql -uroot
+CREATE USER 'admin'@'localhost' IDENTIFIED BY '';
+GRANT ALL PRIVILEGES ON *.* TO 'admin'@'localhost';
+mysql -uadmin
+
 # laotop
 sudo apt install -y tlp tlp-rdw
 sudo tlp start
