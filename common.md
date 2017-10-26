@@ -18,6 +18,7 @@ sudo apt install -y git \
  tig \
  tmux \
  htop \
+ csvtool \
  mariadb-server \
  mariadb-client \
  \ zsh
