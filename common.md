@@ -18,6 +18,8 @@ sudo apt install -y git \
  tig \
  tmux \
  htop \
+ mariadb-server \
+ mariadb-client \
  \ zsh
  \ git-cola
  \ build-essential
