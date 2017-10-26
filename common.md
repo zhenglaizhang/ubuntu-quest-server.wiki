@@ -17,6 +17,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 sudo apt install -y git \
  tig \
  tmux \
+ htop \
  \ zsh
  \ git-cola
  \ build-essential
