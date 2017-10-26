@@ -31,6 +31,7 @@ sudo apt install -y git \
  \ gnome-tweak-tool
  \ ubuntu-restricted-extras
 
+sudo mysql_secure_installation
 
 # laotop
 sudo apt install -y tlp tlp-rdw
