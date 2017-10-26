@@ -35,8 +35,8 @@ sudo apt install -y git \
 mysql_secure_installation
 
 sudo mysql -uroot
-CREATE USER 'admin'@'localhost' IDENTIFIED BY '';
-GRANT ALL PRIVILEGES ON *.* TO 'admin'@'localhost';
+CREATE USER 'admin'@'localhost' IDENTIFIED BY 'passw0rd';
+GRANT ALL PRIVILEGES ON * . * TO 'admin'@'localhost';
 mysql -uadmin
 
 # laotop
