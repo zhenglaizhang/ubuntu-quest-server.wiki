@@ -32,6 +32,8 @@ sudo apt install -y git \
  \ gnome-tweak-tool
  \ ubuntu-restricted-extras
 
+sudo pip3 install tabview
+
 # or sudo?
 mysql_secure_installation
 
