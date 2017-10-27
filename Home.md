@@ -7,13 +7,14 @@ Welcome to the ubuntu-quest-server wiki!
 # http://askubuntu.com/questions/660023/how-to-install-ubuntu-14-04-64-bit-with-a-dual-boot-raid-1-partition-on-an-uefi%5D
 
 sudo -s
-apt-get -y install mdadm
-apt-get -y install grub-efi-amd64
+apt -y install mdadm grub-efi-amd64
 sgdisk -z /dev/nvme0n1
 sgdisk -z /dev/nvme1n1
 sgdisk -n 1:0:+300M -t 1:ef00 -c 1:"EFI System" /dev/nvme1n1
 sgdisk -n 2:0:0 -t 2:fd00 -c 2:"Linux RAID" /dev/nvme1n1
 sgdisk /dev/nvme0n1 -R /dev/nvme1n1 -G
+
+# reboot or run `partprobe` to inform OS the partition table update
 mkfs.fat -F 32 /dev/nvme0n1p1
 mkdir /tmp/nvme0n1p1
 mount /dev/nvme0n1p1 /tmp/nvme0n1p1
