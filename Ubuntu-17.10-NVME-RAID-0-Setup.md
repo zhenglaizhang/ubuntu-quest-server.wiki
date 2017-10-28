@@ -115,3 +115,8 @@ update-manager
 
 sudo apt install python3-opencv
 ```
+
+
+## Manual
+
+- use `dconf-editor` to setup `Switch application/window (backward)` shortcuts
