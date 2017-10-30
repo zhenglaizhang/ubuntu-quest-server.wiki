@@ -5,6 +5,13 @@
 - 
 
 ## IDEA
+### Customize
+
+```bash
+sudo sysctl fs.inotify.max_user_watches=524288
+# reboot
+```
+
 ### IDEA plugins
 - python
 - scala
