@@ -12,6 +12,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 ssh-keygen -t rsa -b 4096 -C "zhenglaizhang@hotmail.com"
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_rsa
+cat ~/.ssh/id_rsa.pub | xclip -sel clip
 # goto https://github.com/settings/keys
 # goto https://bitbucket.org/account/user/purestoneguy/ssh-keys/
 ```
