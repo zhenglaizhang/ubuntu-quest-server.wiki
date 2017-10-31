@@ -6,12 +6,12 @@ proxychains sudo pip3 install --upgrade numpy
 # tensorflow 
 https://eatcodeplay.com/installing-tensorflow-with-python-3-on-ec2-gpu-instances-f9fa199eb3cc
 ```
-sudo apt-get install python3-numpy python3-dev python3-pip python3-wheel
-sudo apt-get install libcupti-dev 
-sudo pip3 install six numpy wheel
+sudo apt-get -y install python3-numpy python3-dev python3-pip python3-wheel
+sudo apt-get -y install libcupti-dev 
+sudo pip3 install --upgrade six numpy wheel
 echo "deb [arch=amd64] http://storage.googleapis.com/bazel-apt stable jdk1.8" | sudo tee /etc/apt/sources.list.d/bazel.list
 curl https://bazel.build/bazel-release.pub.gpg | sudo apt-key add -
-sudo apt-get update && sudo apt-get install bazel
+sudo apt-get update && sudo apt-get install -y bazel
 
 
 # install CUDA Toolkit v8.0
