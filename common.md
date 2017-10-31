@@ -15,6 +15,10 @@ ssh-add ~/.ssh/id_rsa
 cat ~/.ssh/id_rsa.pub | xclip -sel clip
 # goto https://github.com/settings/keys
 # goto https://bitbucket.org/account/user/purestoneguy/ssh-keys/
+
+sudo systemctl enable rc-local.service
+sudo systemctl start rc-local.service
+# copy rc.local to /etc/rc.local
 ```
 
 # Install 
