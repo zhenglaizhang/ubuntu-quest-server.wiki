@@ -6,3 +6,15 @@ sudo apt-get install --assume-yes libavcodec-dev libavformat-dev libswscale-dev 
 sudo apt-get install --assume-yes libv4l-dev libtbb-dev libfaac-dev libmp3lame-dev libopencore-amrnb-dev libopencore-amrwb-dev libtheora-dev
 sudo apt-get install --assume-yes libvorbis-dev libxvidcore-dev v4l-utils vtk6
 sudo apt-get install --assume-yes liblapacke-dev libopenblas-dev libgdal-dev checkinstall
+
+
+
+git clone https://github.com/opencv/opencv.git
+cd opencv
+git checkout 3.3
+mkdir build
+export JAVA_HOME=...
+# cmake -DBUILD_SHARED_LIBS=OFF -DWITH_CUDA=OFF ..
+cmake -DBUILD_SHARED_LIBS=OFF -DWITH_CUDA=OFF ..
+make -j8
+```
