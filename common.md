@@ -8,6 +8,12 @@ sudo add-apt-repository ppa:git-core/ppa
 sudo apt update
 
 sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/master/tools/install.sh)"
+
+ssh-keygen -t rsa -b 4096 -C "zhenglaizhang@hotmail.com"
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_rsa
+# goto https://github.com/settings/keys
+# goto https://bitbucket.org/account/user/purestoneguy/ssh-keys/
 ```
 
 # Install 
@@ -15,6 +21,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 # /etc/profile
 
 sudo apt install -y git \
+ xclip \
  cmake \
  tig \
  tmux \
