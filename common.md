@@ -15,6 +15,7 @@ sh -c "$(curl -fsSL https://raw.githubusercontent.com/robbyrussell/oh-my-zsh/mas
 # /etc/profile
 
 sudo apt install -y git \
+ cmake \
  tig \
  tmux \
  htop \
