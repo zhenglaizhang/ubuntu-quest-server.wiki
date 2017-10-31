@@ -25,6 +25,8 @@ sudo systemctl start rc-local.service
 ```
 # /etc/profile
 
+sudo pip3 install --upgrade mycli
+
 sudo apt install -y git \
  xclip \
  cmake \
