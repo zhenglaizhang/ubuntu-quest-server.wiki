@@ -18,6 +18,7 @@ sudo sysctl fs.inotify.max_user_watches=524288
 - vim
 - csv
 - Cython
+- .ignore
 
 ## Clion
 
