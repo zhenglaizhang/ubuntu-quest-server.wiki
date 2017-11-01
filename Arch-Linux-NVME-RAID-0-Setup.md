@@ -92,4 +92,17 @@ pacman -S zsh wpa_supplicant dialog vim
 useradd -m -G wheel -s /bin/zsh zhenglai
 passwd zhenglai
 visudo
+
+exit 
+exit
+reboot
+```
+
+```bash
+# /etc/pacman.conf
+[archlinuxcn]
+SigLevel = Optional TrustedOnly
+Server = http://repo.archlinuxcn.org/$arch
+pacman -S archlinuxcn-keyring
+
 ```
