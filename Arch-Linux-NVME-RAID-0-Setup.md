@@ -105,4 +105,7 @@ SigLevel = Optional TrustedOnly
 Server = http://repo.archlinuxcn.org/$arch
 pacman -S archlinuxcn-keyring
 
+
+# uncomment the [multilib] section in /etc/pacman.conf
+
 ```
