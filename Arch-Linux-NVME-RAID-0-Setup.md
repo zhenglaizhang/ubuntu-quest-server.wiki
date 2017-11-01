@@ -46,4 +46,48 @@ cat /mnt/etc/fstab
 mdadm --detail --scan >> /mnt/etc/mdadm.conf
 cat /mnt/etc/mdadm.conf
 arch-chroot /mnt
+
+
+pacstrap /mnt base base-devel
+
+genfstab -U -p /mnt >> /mnt/etc/fstab
+cat /mnt/etc/fstab
+mdadm --detail --scan >> /mnt/etc/mdadm.conf
+cat /mnt/etc/mdadm.conf
+
+arch-chroot /mnt
+# nano /etc/locale.gen
+# uncomment en_US.UTF-8、zh_CN.UTF-8、zh_TW.UTF-8
+locale-gen
+echo LANG=en_US.UTF-8 > /etc/locale.conf
+
+
+ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime
+hwclock --systohc
+
+
+passwd
+
+echo zhenglai-p50 > /etc/hostname
+# add `127.0.1.1	myhostname.localdomain	myhostname` to /etc/hosts
+
+# add `mdadm_udev` to HOOKS section of vi /etc/mkinitcpio.conf
+mkinitcpio -p linux
+
+bootctl install 
+vi /boot/loader/entries/arch.conf
+title          Arch Linux
+linux          /vmlinuz-linux
+initrd         /initramfs-linux.img
+options        root=/dev/md0 rw
+
+
+vi /boot/loader/loader.conf
+default  arch
+timeout  5
+
+pacman -S zsh wpa_supplicant dialog vim
+useradd -m -G wheel -s /bin/zsh zhenglai
+passwd zhenglai
+visudo
 ```
