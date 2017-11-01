@@ -85,7 +85,9 @@ options        root=/dev/md0 rw
 vi /boot/loader/loader.conf
 default  arch
 timeout  5
-
+pacman -S openssh
+systemctl enable sshd
+systemctl start sshd
 pacman -S zsh wpa_supplicant dialog vim
 useradd -m -G wheel -s /bin/zsh zhenglai
 passwd zhenglai
