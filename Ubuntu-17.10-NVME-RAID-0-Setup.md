@@ -84,7 +84,7 @@ wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
 sudo dpkg -i google-chrome-stable_current_amd64.deb
 sudo apt-get -f install -y
 
-sudo apt install -y mesa-common-dev freeglut3-dev git python3 oracle-java8-installer python3-numpy python3-dev python3-pip python3-wheel libcupti-dev bazel ninja-build libopenblas-dev tig tmux htop csvtool mariadb-server mariadb-client vlc meld zsh openssh-server gnome-tweak-tool tlp fcitx lm-sensors
+sudo apt install -y mesa-common-dev freeglut3-dev git python3 oracle-java8-installer python3-numpy python3-dev python3-pip python3-wheel libcupti-dev bazel ninja-build libopenblas-dev tig tmux htop csvtool mariadb-server mariadb-client vlc meld zsh openssh-server gnome-tweak-tool tlp fcitx lm-sensors proxychains curl wget
 sudo pip3 install --upgrade pip
 sudo add-apt-repository ppa:webupd8team/java
 sudo apt update; sudo apt install oracle-java9-installer
